@@ -21,6 +21,9 @@ This repository holds **links only**, never project code. Each entry is two smal
 }
 ```
 
+vie-stack's own examples are folders of
+[vie-stack/reel-examples](https://github.com/vie-stack/reel-examples) (and of reel's `examples/`).
+
 `index.json` is made from the entries by `scripts/index.mjs` (the **Index** workflow does it on
 `main`); the studio reads it from
 `https://raw.githubusercontent.com/vie-stack/reel-gallery/main/index.json`.
