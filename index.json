@@ -2,12 +2,68 @@
   "version": 1,
   "entries": [
     {
+      "slug": "vie-stack-app-reveal",
+      "title": "App feature reveal",
+      "author": "vie-stack",
+      "description": "A phone mockup rises in, then three callouts point at a screen that comes alive: a ring fills, tasks tick off. 16:9.",
+      "url": "https://github.com/vie-stack/reel-examples/tree/main/app-reveal",
+      "thumbnail": "entries/vie-stack-app-reveal.jpg"
+    },
+    {
+      "slug": "vie-stack-before-after",
+      "title": "Before / after reveal",
+      "author": "vie-stack",
+      "description": "One room drawn twice and a divider that sweeps across, sways in the middle and leaves the after picture. 1:1.",
+      "url": "https://github.com/vie-stack/reel-examples/tree/main/before-after",
+      "thumbnail": "entries/vie-stack-before-after.jpg"
+    },
+    {
+      "slug": "vie-stack-challenge-tracker",
+      "title": "30-day challenge tracker",
+      "author": "vie-stack",
+      "description": "Day 1 to day 30: a counter that speeds up and slows down, a grid that fills, a page count and milestone notes. 9:16.",
+      "url": "https://github.com/vie-stack/reel-examples/tree/main/challenge-tracker",
+      "thumbnail": "entries/vie-stack-challenge-tracker.jpg"
+    },
+    {
       "slug": "vie-stack-charts",
       "title": "Charts",
       "author": "vie-stack",
       "description": "Bars, a donut and lines that grow in by frame, from a JSON file.",
       "url": "https://github.com/vie-stack/reel/tree/main/examples/charts",
       "thumbnail": "entries/vie-stack-charts.jpg"
+    },
+    {
+      "slug": "vie-stack-pov-meme",
+      "title": "POV text meme",
+      "author": "vie-stack",
+      "description": "A POV setup line, then hard cuts through the night with snap zooms, ending in a shake. 9:16, punchy timing.",
+      "url": "https://github.com/vie-stack/reel-examples/tree/main/pov-meme",
+      "thumbnail": "entries/vie-stack-pov-meme.jpg"
+    },
+    {
+      "slug": "vie-stack-quote-card",
+      "title": "Quote card in kinetic type",
+      "author": "vie-stack",
+      "description": "A quote that lands word by word, each line at its own size, key words marked in the accent color. 1:1.",
+      "url": "https://github.com/vie-stack/reel-examples/tree/main/quote-card",
+      "thumbnail": "entries/vie-stack-quote-card.jpg"
+    },
+    {
+      "slug": "vie-stack-recipe-steps",
+      "title": "Recipe steps with timers",
+      "author": "vie-stack",
+      "description": "A recipe card by card: ingredients, then each step with a drawing and a timer ring counting down. 9:16.",
+      "url": "https://github.com/vie-stack/reel-examples/tree/main/recipe-steps",
+      "thumbnail": "entries/vie-stack-recipe-steps.jpg"
+    },
+    {
+      "slug": "vie-stack-stats-story",
+      "title": "Stats story",
+      "author": "vie-stack",
+      "description": "A number that counts up, a bar chart, a line chart and one big result, each sliding in over the last. 9:16.",
+      "url": "https://github.com/vie-stack/reel-examples/tree/main/stats-story",
+      "thumbnail": "entries/vie-stack-stats-story.jpg"
     },
     {
       "slug": "vie-stack-title-intro",
@@ -18,12 +74,36 @@
       "thumbnail": "entries/vie-stack-title-intro.jpg"
     },
     {
+      "slug": "vie-stack-top-five",
+      "title": "Top 5 countdown",
+      "author": "vie-stack",
+      "description": "A countdown of five numbered cards, filled in from #5 up to #1, the newest lit, then a question to end on. 9:16, from data.json.",
+      "url": "https://github.com/vie-stack/reel-examples/tree/main/top-five",
+      "thumbnail": "entries/vie-stack-top-five.jpg"
+    },
+    {
       "slug": "vie-stack-transitions",
       "title": "Transitions",
       "author": "vie-stack",
       "description": "Scenes joined with fade, crossfade, slide and wipe.",
       "url": "https://github.com/vie-stack/reel/tree/main/examples/transitions",
       "thumbnail": "entries/vie-stack-transitions.jpg"
+    },
+    {
+      "slug": "vie-stack-travel-route",
+      "title": "Travel route map",
+      "author": "vie-stack",
+      "description": "A route that draws itself across made-up islands, a dot travelling on it and each stop popping in with its day. 16:9.",
+      "url": "https://github.com/vie-stack/reel-examples/tree/main/travel-route",
+      "thumbnail": "entries/vie-stack-travel-route.jpg"
+    },
+    {
+      "slug": "vie-stack-word-captions",
+      "title": "Word-by-word captions",
+      "author": "vie-stack",
+      "description": "Talking-head captions: bold words in groups of three, the spoken word on a box that jumps from word to word. 9:16, English and Vietnamese.",
+      "url": "https://github.com/vie-stack/reel-examples/tree/main/word-captions",
+      "thumbnail": "entries/vie-stack-word-captions.jpg"
     }
   ]
 }
