@@ -42,6 +42,14 @@
       "thumbnail": "entries/vie-stack-doodle.jpg"
     },
     {
+      "slug": "vie-stack-infographic",
+      "title": "Infographic",
+      "author": "vie-stack",
+      "description": "Coffee in numbers: a count-up, ten people marked one by one, a donut filling slice by slice, growing bars and a step flow, all from input props. 16:9.",
+      "url": "https://github.com/vie-stack/reel-examples/tree/main/infographic",
+      "thumbnail": "entries/vie-stack-infographic.jpg"
+    },
+    {
       "slug": "vie-stack-pov-meme",
       "title": "POV text meme",
       "author": "vie-stack",
