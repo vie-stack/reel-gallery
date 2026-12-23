@@ -34,6 +34,14 @@
       "thumbnail": "entries/vie-stack-charts.jpg"
     },
     {
+      "slug": "vie-stack-chat",
+      "title": "Text-message chat",
+      "author": "vie-stack",
+      "description": "A chat on a phone screen, one message at a time: typing dots, bubbles that pop in and slide up, Seen under the last. The conversation is an input prop. 9:16.",
+      "url": "https://github.com/vie-stack/reel-examples/tree/main/chat",
+      "thumbnail": "entries/vie-stack-chat.jpg"
+    },
+    {
       "slug": "vie-stack-doodle",
       "title": "Doodle explainer",
       "author": "vie-stack",
